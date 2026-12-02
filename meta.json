@@ -1,0 +1,629 @@
+{
+ "id": "w344",
+ "repo": "iwayaichirokushokan-ozakisaburoate",
+ "repository": "https://github.com/boku-kai/iwayaichirokushokan-ozakisaburoate",
+ "title": "巌谷一六書簡 尾崎三良宛",
+ "writer": "巖谷一六",
+ "script": "行書・草書",
+ "era": "明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/12850403",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12850403",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850403/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850403/images/001.jpg",
+     "thumb": "ndl/12850403/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850403/R0000001",
+     "width": 7018,
+     "height": 3894,
+     "rect": [
+      3033,
+      80,
+      1152,
+      2983
+     ]
+    },
+    {
+     "file": "ndl/12850403/images/002.jpg",
+     "thumb": "ndl/12850403/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850403/R0000002",
+     "width": 7018,
+     "height": 3894,
+     "rect": [
+      3009,
+      104,
+      1136,
+      2999
+     ]
+    },
+    {
+     "file": "ndl/12850403/images/004.jpg",
+     "thumb": "ndl/12850403/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850403/R0000004",
+     "width": 7018,
+     "height": 3894,
+     "rect": [
+      104,
+      240,
+      6778,
+      2847
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850404",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12850404",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850404/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850404/images/001.jpg",
+     "thumb": "ndl/12850404/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850404/R0000001",
+     "width": 9448,
+     "height": 3981,
+     "rect": [
+      4200,
+      80,
+      1230,
+      3060
+     ]
+    },
+    {
+     "file": "ndl/12850404/images/004.jpg",
+     "thumb": "ndl/12850404/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850404/R0000004",
+     "width": 9448,
+     "height": 3981,
+     "rect": [
+      0,
+      230,
+      7550,
+      2800
+     ]
+    },
+    {
+     "file": "ndl/12850404/images/005.jpg",
+     "thumb": "ndl/12850404/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850404/R0000005",
+     "width": 9448,
+     "height": 3981,
+     "rect": [
+      1000,
+      200,
+      8448,
+      2850
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850405",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": 1894,
+   "source": "https://dl.ndl.go.jp/pid/12850405",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850405/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850405/images/001.jpg",
+     "thumb": "ndl/12850405/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850405/R0000001",
+     "width": 6820,
+     "height": 3864,
+     "rect": [
+      2950,
+      80,
+      1100,
+      2940
+     ]
+    },
+    {
+     "file": "ndl/12850405/images/002.jpg",
+     "thumb": "ndl/12850405/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850405/R0000002",
+     "width": 6820,
+     "height": 3864,
+     "rect": [
+      2870,
+      90,
+      1110,
+      2930
+     ]
+    },
+    {
+     "file": "ndl/12850405/images/004.jpg",
+     "thumb": "ndl/12850405/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850405/R0000004",
+     "width": 6820,
+     "height": 3864,
+     "rect": [
+      1050,
+      220,
+      5050,
+      2560
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850406",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": 1896,
+   "source": "https://dl.ndl.go.jp/pid/12850406",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850406/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850406/images/001.jpg",
+     "thumb": "ndl/12850406/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850406/R0000001",
+     "width": 5650,
+     "height": 4741,
+     "rect": [
+      2213,
+      885,
+      1205,
+      3145
+     ]
+    },
+    {
+     "file": "ndl/12850406/images/002.jpg",
+     "thumb": "ndl/12850406/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850406/R0000002",
+     "width": 5650,
+     "height": 4741,
+     "rect": [
+      2138,
+      885,
+      1215,
+      3145
+     ]
+    },
+    {
+     "file": "ndl/12850406/images/004.jpg",
+     "thumb": "ndl/12850406/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850406/R0000004",
+     "width": 5650,
+     "height": 4741,
+     "rect": [
+      140,
+      130,
+      5330,
+      3800
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850407",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": 1896,
+   "source": "https://dl.ndl.go.jp/pid/12850407",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850407/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850407/images/001.jpg",
+     "thumb": "ndl/12850407/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850407/R0000001",
+     "width": 8176,
+     "height": 3934,
+     "rect": [
+      3480,
+      100,
+      1180,
+      3020
+     ]
+    },
+    {
+     "file": "ndl/12850407/images/002.jpg",
+     "thumb": "ndl/12850407/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850407/R0000002",
+     "width": 8176,
+     "height": 3934,
+     "rect": [
+      3480,
+      90,
+      1180,
+      3020
+     ]
+    },
+    {
+     "file": "ndl/12850407/images/004.jpg",
+     "thumb": "ndl/12850407/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850407/R0000004",
+     "width": 8176,
+     "height": 3934,
+     "rect": [
+      1000,
+      330,
+      6300,
+      2800
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850408",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12850408",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850408/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850408/images/001.jpg",
+     "thumb": "ndl/12850408/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850408/R0000001",
+     "width": 8293,
+     "height": 4005,
+     "rect": [
+      3690,
+      70,
+      1200,
+      3120
+     ]
+    },
+    {
+     "file": "ndl/12850408/images/002.jpg",
+     "thumb": "ndl/12850408/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850408/R0000002",
+     "width": 8293,
+     "height": 4005,
+     "rect": [
+      3640,
+      70,
+      1230,
+      3150
+     ]
+    },
+    {
+     "file": "ndl/12850408/images/004.jpg",
+     "thumb": "ndl/12850408/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850408/R0000004",
+     "width": 8293,
+     "height": 4005,
+     "rect": [
+      800,
+      350,
+      6650,
+      2700
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850409",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": 1893,
+   "source": "https://dl.ndl.go.jp/pid/12850409",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850409/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850409/images/001.jpg",
+     "thumb": "ndl/12850409/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850409/R0000001",
+     "width": 7511,
+     "height": 3980,
+     "rect": [
+      3367,
+      63,
+      1227,
+      3217
+     ]
+    },
+    {
+     "file": "ndl/12850409/images/002.jpg",
+     "thumb": "ndl/12850409/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850409/R0000002",
+     "width": 7511,
+     "height": 3980,
+     "rect": [
+      3330,
+      63,
+      1227,
+      3217
+     ]
+    },
+    {
+     "file": "ndl/12850409/images/004.jpg",
+     "thumb": "ndl/12850409/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850409/R0000004",
+     "width": 7511,
+     "height": 3980,
+     "rect": [
+      850,
+      130,
+      5900,
+      3020
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850410",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12850410",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850410/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850410/images/001.jpg",
+     "thumb": "ndl/12850410/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850410/R0000001",
+     "width": 9448,
+     "height": 4018,
+     "rect": [
+      4204,
+      47,
+      1228,
+      3165
+     ]
+    },
+    {
+     "file": "ndl/12850410/images/002.jpg",
+     "thumb": "ndl/12850410/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850410/R0000002",
+     "width": 9448,
+     "height": 4018,
+     "rect": [
+      4252,
+      47,
+      1228,
+      3181
+     ]
+    },
+    {
+     "file": "ndl/12850410/images/004.jpg",
+     "thumb": "ndl/12850410/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850410/R0000004",
+     "width": 9448,
+     "height": 4018,
+     "rect": [
+      5300,
+      150,
+      4030,
+      3030
+     ]
+    },
+    {
+     "file": "ndl/12850410/images/005.jpg",
+     "thumb": "ndl/12850410/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850410/R0000005",
+     "width": 9448,
+     "height": 4018,
+     "rect": [
+      150,
+      150,
+      9298,
+      3020
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850411",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12850411",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850411/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850411/images/001.jpg",
+     "thumb": "ndl/12850411/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850411/R0000001",
+     "width": 9448,
+     "height": 4004,
+     "rect": [
+      4224,
+      64,
+      1248,
+      3117
+     ]
+    },
+    {
+     "file": "ndl/12850411/images/002.jpg",
+     "thumb": "ndl/12850411/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850411/R0000002",
+     "width": 9448,
+     "height": 4004,
+     "rect": [
+      4240,
+      80,
+      1256,
+      3117
+     ]
+    },
+    {
+     "file": "ndl/12850411/images/004.jpg",
+     "thumb": "ndl/12850411/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850411/R0000004",
+     "width": 9448,
+     "height": 4004,
+     "rect": [
+      0,
+      152,
+      9448,
+      3037
+     ]
+    },
+    {
+     "file": "ndl/12850411/images/005.jpg",
+     "thumb": "ndl/12850411/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850411/R0000005",
+     "width": 9448,
+     "height": 4004,
+     "rect": [
+      88,
+      176,
+      9360,
+      3013
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850412",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": 1893,
+   "source": "https://dl.ndl.go.jp/pid/12850412",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850412/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850412/images/001.jpg",
+     "thumb": "ndl/12850412/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850412/R0000001",
+     "width": 6954,
+     "height": 4179,
+     "rect": [
+      2900,
+      100,
+      1400,
+      3250
+     ]
+    },
+    {
+     "file": "ndl/12850412/images/002.jpg",
+     "thumb": "ndl/12850412/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850412/R0000002",
+     "width": 6954,
+     "height": 4179,
+     "rect": [
+      2820,
+      100,
+      1380,
+      3250
+     ]
+    },
+    {
+     "file": "ndl/12850412/images/004.jpg",
+     "thumb": "ndl/12850412/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850412/R0000004",
+     "width": 6954,
+     "height": 4179,
+     "rect": [
+      750,
+      350,
+      5400,
+      2900
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12850413",
+   "title": "巌谷一六書簡 尾崎三良宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12850413",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12850413/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12850413/images/001.jpg",
+     "thumb": "ndl/12850413/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850413/R0000001",
+     "width": 8133,
+     "height": 3995,
+     "rect": [
+      3391,
+      48,
+      1256,
+      3162
+     ]
+    },
+    {
+     "file": "ndl/12850413/images/002.jpg",
+     "thumb": "ndl/12850413/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850413/R0000002",
+     "width": 8133,
+     "height": 3995,
+     "rect": [
+      3383,
+      40,
+      1272,
+      3170
+     ]
+    },
+    {
+     "file": "ndl/12850413/images/004.jpg",
+     "thumb": "ndl/12850413/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/12850413/R0000004",
+     "width": 8133,
+     "height": 3995,
+     "rect": [
+      176,
+      288,
+      7805,
+      2898
+     ]
+    }
+   ]
+  }
+ ]
+}
